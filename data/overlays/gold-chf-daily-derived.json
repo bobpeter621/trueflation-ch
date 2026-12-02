@@ -4,142 +4,10 @@
   "sourceUrlXauUsd": "https://api.twelvedata.com/time_series?symbol=XAU/USD&interval=1day",
   "sourceUrlUsdChf": "https://api.twelvedata.com/time_series?symbol=USD/CHF&interval=1day",
   "isDerivedQuantity": true,
-  "importedAt": "2026-11-10T14:20:52.372Z",
+  "importedAt": "2026-12-02T01:12:15.770Z",
   "importType": "bulk",
   "unit": "CHF (abgeleitet)",
   "values": [
-    {
-      "date": "2008-04-03",
-      "xauUsd": 903.29999,
-      "usdChf": 1.0101,
-      "goldChf": 912.4233
-    },
-    {
-      "date": "2008-04-04",
-      "xauUsd": 913.29999,
-      "usdChf": 1.0062,
-      "goldChf": 918.9624
-    },
-    {
-      "date": "2008-04-07",
-      "xauUsd": 920.40002,
-      "usdChf": 1.0131,
-      "goldChf": 932.4573
-    },
-    {
-      "date": "2008-04-08",
-      "xauUsd": 915.40002,
-      "usdChf": 1.0148,
-      "goldChf": 928.9479
-    },
-    {
-      "date": "2008-04-09",
-      "xauUsd": 934.20001,
-      "usdChf": 1.0013,
-      "goldChf": 935.4145
-    },
-    {
-      "date": "2008-04-10",
-      "xauUsd": 928.79999,
-      "usdChf": 1.0074,
-      "goldChf": 935.6731
-    },
-    {
-      "date": "2008-04-11",
-      "xauUsd": 925.29999,
-      "usdChf": 1.001,
-      "goldChf": 926.2253
-    },
-    {
-      "date": "2008-04-14",
-      "xauUsd": 924.5,
-      "usdChf": 0.99879998,
-      "goldChf": 923.3906
-    },
-    {
-      "date": "2008-04-15",
-      "xauUsd": 928.40002,
-      "usdChf": 1.00020003,
-      "goldChf": 928.5857
-    },
-    {
-      "date": "2008-04-16",
-      "xauUsd": 945.099976,
-      "usdChf": 0.99989998,
-      "goldChf": 945.0054
-    },
-    {
-      "date": "2008-04-17",
-      "xauUsd": 939.29999,
-      "usdChf": 1.0071,
-      "goldChf": 945.969
-    },
-    {
-      "date": "2008-04-18",
-      "xauUsd": 916.40002,
-      "usdChf": 1.0183,
-      "goldChf": 933.1701
-    },
-    {
-      "date": "2008-04-21",
-      "xauUsd": 914.20001,
-      "usdChf": 1.0088,
-      "goldChf": 922.245
-    },
-    {
-      "date": "2008-04-22",
-      "xauUsd": 918,
-      "usdChf": 1.0029,
-      "goldChf": 920.6622
-    },
-    {
-      "date": "2008-04-23",
-      "xauUsd": 904.20001,
-      "usdChf": 1.0155,
-      "goldChf": 918.2151
-    },
-    {
-      "date": "2008-04-24",
-      "xauUsd": 886.79999,
-      "usdChf": 1.0357,
-      "goldChf": 918.4587
-    },
-    {
-      "date": "2008-04-25",
-      "xauUsd": 886.15002,
-      "usdChf": 1.0338,
-      "goldChf": 916.1019
-    },
-    {
-      "date": "2008-04-28",
-      "xauUsd": 893.5,
-      "usdChf": 1.0333,
-      "goldChf": 923.2536
-    },
-    {
-      "date": "2008-04-29",
-      "xauUsd": 871.049988,
-      "usdChf": 1.0379,
-      "goldChf": 904.0628
-    },
-    {
-      "date": "2008-04-30",
-      "xauUsd": 870.95001,
-      "usdChf": 1.0354,
-      "goldChf": 901.7816
-    },
-    {
-      "date": "2008-05-01",
-      "xauUsd": 852.65002,
-      "usdChf": 1.0478,
-      "goldChf": 893.4067
-    },
-    {
-      "date": "2008-05-02",
-      "xauUsd": 856.45001,
-      "usdChf": 1.0577,
-      "goldChf": 905.8672
-    },
     {
       "date": "2008-05-05",
       "xauUsd": 874.049988,
@@ -29116,9 +28984,141 @@
     },
     {
       "date": "2026-11-10",
-      "xauUsd": 4052.96475,
-      "usdChf": 0.82297,
-      "goldChf": 3335.4684
+      "xauUsd": 4030.42411,
+      "usdChf": 0.82498,
+      "goldChf": 3325.0193
+    },
+    {
+      "date": "2026-11-11",
+      "xauUsd": 3987.03243,
+      "usdChf": 0.833,
+      "goldChf": 3321.198
+    },
+    {
+      "date": "2026-11-12",
+      "xauUsd": 3883.65515,
+      "usdChf": 0.83541,
+      "goldChf": 3244.4443
+    },
+    {
+      "date": "2026-11-13",
+      "xauUsd": 3875.68335,
+      "usdChf": 0.83939,
+      "goldChf": 3253.2098
+    },
+    {
+      "date": "2026-11-14",
+      "xauUsd": 3874.50535,
+      "usdChf": 0.83879,
+      "goldChf": 3249.8963
+    },
+    {
+      "date": "2026-11-15",
+      "xauUsd": 3880.51921,
+      "usdChf": 0.83891,
+      "goldChf": 3255.4064
+    },
+    {
+      "date": "2026-11-16",
+      "xauUsd": 3864.43532,
+      "usdChf": 0.83991,
+      "goldChf": 3245.7779
+    },
+    {
+      "date": "2026-11-17",
+      "xauUsd": 3846.8026,
+      "usdChf": 0.83962,
+      "goldChf": 3229.8524
+    },
+    {
+      "date": "2026-11-18",
+      "xauUsd": 3723.72756,
+      "usdChf": 0.84393,
+      "goldChf": 3142.5654
+    },
+    {
+      "date": "2026-11-19",
+      "xauUsd": 3666.8714,
+      "usdChf": 0.84417,
+      "goldChf": 3095.4628
+    },
+    {
+      "date": "2026-11-20",
+      "xauUsd": 3520.57004,
+      "usdChf": 0.83882,
+      "goldChf": 2953.1246
+    },
+    {
+      "date": "2026-11-21",
+      "xauUsd": 3536.202,
+      "usdChf": 0.83984,
+      "goldChf": 2969.8439
+    },
+    {
+      "date": "2026-11-22",
+      "xauUsd": 3532.82841,
+      "usdChf": 0.8399,
+      "goldChf": 2967.2226
+    },
+    {
+      "date": "2026-11-23",
+      "xauUsd": 3643.42253,
+      "usdChf": 0.84176,
+      "goldChf": 3066.8873
+    },
+    {
+      "date": "2026-11-24",
+      "xauUsd": 3556.26007,
+      "usdChf": 0.8354,
+      "goldChf": 2970.8997
+    },
+    {
+      "date": "2026-11-25",
+      "xauUsd": 3547.53124,
+      "usdChf": 0.83091,
+      "goldChf": 2947.6792
+    },
+    {
+      "date": "2026-11-26",
+      "xauUsd": 3567.46665,
+      "usdChf": 0.8342,
+      "goldChf": 2975.9807
+    },
+    {
+      "date": "2026-11-27",
+      "xauUsd": 3654.39807,
+      "usdChf": 0.83643,
+      "goldChf": 3056.6482
+    },
+    {
+      "date": "2026-11-28",
+      "xauUsd": 3654.49077,
+      "usdChf": 0.83607,
+      "goldChf": 3055.4101
+    },
+    {
+      "date": "2026-11-29",
+      "xauUsd": 3654.55725,
+      "usdChf": 0.83623,
+      "goldChf": 3056.0504
+    },
+    {
+      "date": "2026-11-30",
+      "xauUsd": 3630.81056,
+      "usdChf": 0.84151,
+      "goldChf": 3055.3634
+    },
+    {
+      "date": "2026-12-01",
+      "xauUsd": 3617.1729,
+      "usdChf": 0.84694,
+      "goldChf": 3063.5284
+    },
+    {
+      "date": "2026-12-02",
+      "xauUsd": 3583.97041,
+      "usdChf": 0.84743,
+      "goldChf": 3037.164
     }
   ]
 }
