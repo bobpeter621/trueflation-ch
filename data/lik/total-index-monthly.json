@@ -8099,7 +8099,13 @@
       "indexValue": 1119.8,
       "changeRateVorjahresmonat": 1.5,
       "changeRateVormonat": 0.2
+    },
+    {
+      "indexDate": 20261101,
+      "indexValue": 1116.8,
+      "changeRateVorjahresmonat": 1.4,
+      "changeRateVormonat": -0.3
     }
   ],
-  "lastIncrementalUpdate": "2026-11-03T13:38:29.362Z"
+  "lastIncrementalUpdate": "2026-12-03T06:14:24.773Z"
 }

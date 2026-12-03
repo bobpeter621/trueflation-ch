@@ -18449,7 +18449,65 @@
           "index": 99.6624
         }
       ]
+    },
+    {
+      "indexDate": 20261101,
+      "mainIndex": 101.4107,
+      "positionen": [
+        {
+          "posId": 1,
+          "index": 101.4916
+        },
+        {
+          "posId": 2,
+          "index": 100.5992
+        },
+        {
+          "posId": 3,
+          "index": 102.9942
+        },
+        {
+          "posId": 4,
+          "index": 102.333
+        },
+        {
+          "posId": 5,
+          "index": 100.2639
+        },
+        {
+          "posId": 6,
+          "index": 99.6452
+        },
+        {
+          "posId": 7,
+          "index": 103.9767
+        },
+        {
+          "posId": 8,
+          "index": 102.838
+        },
+        {
+          "posId": 9,
+          "index": 101.6902
+        },
+        {
+          "posId": 10,
+          "index": 99.9811
+        },
+        {
+          "posId": 11,
+          "index": 99.2158
+        },
+        {
+          "posId": 12,
+          "index": 102.3459
+        },
+        {
+          "posId": 13,
+          "index": 99.8802
+        }
+      ]
     }
   ],
-  "lastIncrementalUpdate": "2026-11-03T13:38:29.372Z"
+  "lastIncrementalUpdate": "2026-12-03T06:14:24.779Z"
 }
