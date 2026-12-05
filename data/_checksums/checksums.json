@@ -1,14 +1,14 @@
 {
   "_comment": "Prüfsummen über publizierte Datenstände (US 5.5). SHA-256 über Dateiinhalt, exkl. volatiler Metafelder (importedAt etc.). Bei jedem Pipeline-Lauf neu geschrieben, versioniert im Git-Verlauf.",
-  "generatedAt": "2026-12-04T14:20:32.028Z",
+  "generatedAt": "2026-12-05T15:13:34.675Z",
   "checksums": {
     "data/kvpi-premium-index/premium-index-ch.json": "684b95ba265f821e7bba5e6bc981cf4feb2fa3a5e60e9d7c54812c7e8a87d040",
     "data/lik/major-groups-monthly.json": "bf2f0aa8b2bcc2c625e1d4565995e91be1abcd29d604e0b4da8540c50142d1c1",
     "data/lik/major-groups-yearly.json": "083a2e40650dd5d830fdd58aa73f4c81b1adf8b61a47cbd881087422814806b7",
     "data/lik/total-index-monthly.json": "4425beed119ae997998e9347682dbbeabd27a4d73cd7631658aad4db66589fb9",
     "data/lik/total-index-yearly.json": "cf1bfaa567157e159c703f2e19b7ce080f88b5b30ce2544d38fc7f761dc252ce",
-    "data/overlays/btc-chf-daily.json": "db1c8e6a007141950c5807eaf7158f29098337fd1e471bb9045a746c080b35d0",
-    "data/overlays/gold-chf-daily-derived.json": "db1299eb7dcb64c828979537e63204b0b30f0442dbfc601f7dd9993599980e2a",
+    "data/overlays/btc-chf-daily.json": "d5d0d7a65fb97210a3f2e2c6e4edeaed47cce9161bc684cab9e264588e4ee853",
+    "data/overlays/gold-chf-daily-derived.json": "06cfb631796154c4a88b188029c3d047adfeefb387af5b29997eb30023bbc3ab",
     "data/rent-correction/coverage-check-28082026.json": "81969afc3689e2135ade89833906433bc78f99779b0ac1eb515343df048252ca",
     "data/rent-correction/rent-correction-longtenure-check.json": "06031d2ab4938208e3b671796daab6c7a04384a912c958422bcf1a47d824e161",
     "data/rent-correction/rent-correction.json": "db8376586df4e2f5994452579b327ff8a939cc003c494f081aff3e6e6417ebad",
