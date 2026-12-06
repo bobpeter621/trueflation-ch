@@ -4,7 +4,7 @@
   "sourceUrlBtcUsd": "https://www.bitstamp.net/api/v2/ohlc/btcusd/",
   "sourceUrlUsdChf": "https://api.twelvedata.com/time_series?symbol=USD/CHF&interval=1day",
   "isDerivedQuantity": true,
-  "importedAt": "2026-12-05T15:13:34.573Z",
+  "importedAt": "2026-12-06T15:15:11.599Z",
   "importType": "bulk",
   "unit": "CHF (abgeleitet)",
   "values": [
@@ -24874,9 +24874,15 @@
     },
     {
       "date": "2026-12-05",
-      "btcUsd": 42369.64,
-      "usdChf": 0.85183,
-      "close": 36091.7304
+      "btcUsd": 43025.04,
+      "usdChf": 0.85191,
+      "close": 36653.4618
+    },
+    {
+      "date": "2026-12-06",
+      "btcUsd": 46088.46,
+      "usdChf": 0.85193,
+      "close": 39264.1417
     }
   ]
 }

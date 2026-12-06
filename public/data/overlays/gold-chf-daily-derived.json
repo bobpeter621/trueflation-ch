@@ -4,16 +4,10 @@
   "sourceUrlXauUsd": "https://api.twelvedata.com/time_series?symbol=XAU/USD&interval=1day",
   "sourceUrlUsdChf": "https://api.twelvedata.com/time_series?symbol=USD/CHF&interval=1day",
   "isDerivedQuantity": true,
-  "importedAt": "2026-12-05T15:13:34.576Z",
+  "importedAt": "2026-12-06T15:15:11.603Z",
   "importType": "bulk",
   "unit": "CHF (abgeleitet)",
   "values": [
-    {
-      "date": "2008-05-08",
-      "xauUsd": 883.29999,
-      "usdChf": 1.0509,
-      "goldChf": 928.26
-    },
     {
       "date": "2008-05-09",
       "xauUsd": 884.90002,
@@ -29116,9 +29110,15 @@
     },
     {
       "date": "2026-12-05",
-      "xauUsd": 3790.52226,
-      "usdChf": 0.85183,
-      "goldChf": 3228.8806
+      "xauUsd": 3790.51892,
+      "usdChf": 0.85191,
+      "goldChf": 3229.181
+    },
+    {
+      "date": "2026-12-06",
+      "xauUsd": 3792.98007,
+      "usdChf": 0.85193,
+      "goldChf": 3231.3535
     }
   ]
 }
