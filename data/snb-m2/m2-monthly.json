@@ -1,8 +1,8 @@
 {
   "_comment": "Automatisch generiert durch scripts/pipeline/bulk-import-snb-m2.mjs — nicht manuell editieren.",
   "sourceUrl": "https://data.snb.ch/api/cube/snbmonagg/data/csv/de?dimSel=D0(B),D1(GM2)",
-  "sourcePublishingDate": "2026-11-23 09:00",
-  "importedAt": "2026-12-10T21:58:01.936Z",
+  "sourcePublishingDate": "2026-12-21 09:00",
+  "importedAt": "2027-01-01T14:30:29.047Z",
   "importType": "bulk",
   "unit": "Mio. CHF",
   "aggregate": "M2 (D1=GM2)",
@@ -2969,61 +2969,67 @@
       "date": "2026-01",
       "d0": "B",
       "d1": "GM2",
-      "value": 1104303
+      "value": 1104308
     },
     {
       "date": "2026-02",
       "d0": "B",
       "d1": "GM2",
-      "value": 1106700
+      "value": 1106704
     },
     {
       "date": "2026-03",
       "d0": "B",
       "d1": "GM2",
-      "value": 1114135
+      "value": 1114140
     },
     {
       "date": "2026-04",
       "d0": "B",
       "d1": "GM2",
-      "value": 1117008
+      "value": 1117012
     },
     {
       "date": "2026-05",
       "d0": "B",
       "d1": "GM2",
-      "value": 1118693
+      "value": 1118698
     },
     {
       "date": "2026-06",
       "d0": "B",
       "d1": "GM2",
-      "value": 1116864
+      "value": 1116868
     },
     {
       "date": "2026-07",
       "d0": "B",
       "d1": "GM2",
-      "value": 1117959
+      "value": 1117963
     },
     {
       "date": "2026-08",
       "d0": "B",
       "d1": "GM2",
-      "value": 1124963
+      "value": 1124968
     },
     {
       "date": "2026-09",
       "d0": "B",
       "d1": "GM2",
-      "value": 1124570
+      "value": 1124574
     },
     {
       "date": "2026-10",
       "d0": "B",
       "d1": "GM2",
-      "value": 1133871
+      "value": 1135560
+    },
+    {
+      "date": "2026-11",
+      "d0": "B",
+      "d1": "GM2",
+      "value": 1138630
     }
   ]
 }

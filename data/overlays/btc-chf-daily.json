@@ -4,7 +4,7 @@
   "sourceUrlBtcUsd": "https://www.bitstamp.net/api/v2/ohlc/btcusd/",
   "sourceUrlUsdChf": "https://api.twelvedata.com/time_series?symbol=USD/CHF&interval=1day",
   "isDerivedQuantity": true,
-  "importedAt": "2026-12-10T21:58:20.390Z",
+  "importedAt": "2027-01-01T14:30:46.309Z",
   "importType": "bulk",
   "unit": "CHF (abgeleitet)",
   "values": [
@@ -24904,9 +24904,141 @@
     },
     {
       "date": "2026-12-10",
-      "btcUsd": 47338.08,
+      "btcUsd": 46872.81,
       "usdChf": 0.86552,
-      "close": 40972.055
+      "close": 40569.3545
+    },
+    {
+      "date": "2026-12-11",
+      "btcUsd": 46933.54,
+      "usdChf": 0.86292,
+      "close": 40499.8903
+    },
+    {
+      "date": "2026-12-12",
+      "btcUsd": 47605.73,
+      "usdChf": 0.86245,
+      "close": 41057.5618
+    },
+    {
+      "date": "2026-12-13",
+      "btcUsd": 47577.02,
+      "usdChf": 0.86217,
+      "close": 41019.4793
+    },
+    {
+      "date": "2026-12-14",
+      "btcUsd": 45693.17,
+      "usdChf": 0.86671,
+      "close": 39602.7274
+    },
+    {
+      "date": "2026-12-15",
+      "btcUsd": 44240.93,
+      "usdChf": 0.86732,
+      "close": 38371.0434
+    },
+    {
+      "date": "2026-12-16",
+      "btcUsd": 43976.27,
+      "usdChf": 0.87368,
+      "close": 38421.1876
+    },
+    {
+      "date": "2026-12-17",
+      "btcUsd": 44770.96,
+      "usdChf": 0.86704,
+      "close": 38818.2132
+    },
+    {
+      "date": "2026-12-18",
+      "btcUsd": 45700,
+      "usdChf": 0.86809,
+      "close": 39671.713
+    },
+    {
+      "date": "2026-12-19",
+      "btcUsd": 47043.62,
+      "usdChf": 0.86994,
+      "close": 40925.1268
+    },
+    {
+      "date": "2026-12-20",
+      "btcUsd": 46406.22,
+      "usdChf": 0.86873,
+      "close": 40314.4755
+    },
+    {
+      "date": "2026-12-21",
+      "btcUsd": 44988.9,
+      "usdChf": 0.86585,
+      "close": 38953.6391
+    },
+    {
+      "date": "2026-12-22",
+      "btcUsd": 47965.23,
+      "usdChf": 0.86477,
+      "close": 41478.8919
+    },
+    {
+      "date": "2026-12-23",
+      "btcUsd": 47013.31,
+      "usdChf": 0.86595,
+      "close": 40711.1758
+    },
+    {
+      "date": "2026-12-24",
+      "btcUsd": 49186.63,
+      "usdChf": 0.86254,
+      "close": 42425.4358
+    },
+    {
+      "date": "2026-12-25",
+      "btcUsd": 49875.53,
+      "usdChf": 0.86373,
+      "close": 43078.9915
+    },
+    {
+      "date": "2026-12-26",
+      "btcUsd": 49306.39,
+      "usdChf": 0.85609,
+      "close": 42210.7074
+    },
+    {
+      "date": "2026-12-27",
+      "btcUsd": 49250.89,
+      "usdChf": 0.86235,
+      "close": 42471.505
+    },
+    {
+      "date": "2026-12-28",
+      "btcUsd": 48968.41,
+      "usdChf": 0.86436,
+      "close": 42326.3349
+    },
+    {
+      "date": "2026-12-29",
+      "btcUsd": 48026,
+      "usdChf": 0.86852,
+      "close": 41711.5415
+    },
+    {
+      "date": "2026-12-30",
+      "btcUsd": 49947.42,
+      "usdChf": 0.86901,
+      "close": 43404.8075
+    },
+    {
+      "date": "2026-12-31",
+      "btcUsd": 49319.82,
+      "usdChf": 0.87425,
+      "close": 43117.8526
+    },
+    {
+      "date": "2027-01-01",
+      "btcUsd": 49105,
+      "usdChf": 0.87381,
+      "close": 42908.4401
     }
   ]
 }
